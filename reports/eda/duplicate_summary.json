@@ -1,0 +1,8 @@
+{
+    "total_rows": 284807,
+    "duplicate_groups": 773,
+    "rows_in_duplicate_groups": 1854,
+    "extra_duplicate_occurrences": 1081,
+    "fraud_duplicate_groups": 13,
+    "fraud_extra_occurrences": 19
+}

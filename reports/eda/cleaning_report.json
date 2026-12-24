@@ -1,0 +1,12 @@
+{
+    "original_rows": 284807,
+    "cleaned_rows": 283726,
+    "removed_rows": 1081,
+    "remaining_duplicates": 0,
+    "missing_values": 0,
+    "legitimate_before": 284315,
+    "fraud_before": 492,
+    "legitimate_after": 283253,
+    "fraud_after": 473,
+    "cleaning_policy": "Remove exact duplicate rows, preserving the first occurrence."
+}

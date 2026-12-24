@@ -1,0 +1,7 @@
+{
+    "features_analyzed": 30,
+    "total_iqr_outliers": 367659,
+    "features_with_outliers": 29,
+    "top_outlier_feature": "V27",
+    "outlier_policy": "Outliers are identified for analysis but are not automatically removed."
+}

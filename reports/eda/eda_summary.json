@@ -1,0 +1,10 @@
+{
+    "rows": 283726,
+    "columns": 31,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "fraud_transactions": 473,
+    "legitimate_transactions": 283253,
+    "fraud_percentage": 0.1667101358352777,
+    "class_imbalance_ratio": 598.8435517970402
+}
