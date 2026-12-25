@@ -11,25 +11,31 @@ venv/
 !.env.example
 .kaggle/
 
-# Data files
+# Data
 data/raw/*
 !data/raw/.gitkeep
-
 data/processed/*
 !data/processed/.gitkeep
-
 data/reference/*
 !data/reference/.gitkeep
 
-# MLflow
+# Models and MLflow
+models/
+mlflow.db
 mlruns/
 mlartifacts/
+
+# Generated prediction outputs
+reports/tables/*predictions.csv
 
 # Notebooks
 .ipynb_checkpoints/
 
-# OS
+# OS and logs
 .DS_Store
-
-# Logs
 *.log
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/

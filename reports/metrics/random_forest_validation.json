@@ -1,0 +1,23 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.02493944677069031,
+    "target_recall": 0.9,
+    "accuracy": 0.9942473433185508,
+    "precision": 0.1588785046728972,
+    "recall": 0.9107142857142857,
+    "f1_score": 0.27055702917771884,
+    "roc_auc": 0.9836281474766334,
+    "pr_auc": 0.8445383675658933,
+    "confusion_matrix": [
+        [
+            47478,
+            270
+        ],
+        [
+            5,
+            51
+        ]
+    ],
+    "training_time_seconds": 21.4969539642334,
+    "alerts": 321
+}

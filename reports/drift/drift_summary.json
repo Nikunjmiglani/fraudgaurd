@@ -1,0 +1,19 @@
+{
+    "reference_dataset": "train",
+    "comparisons": {
+        "train_vs_test": {
+            "features_analyzed": 30,
+            "high_psi_features": 5,
+            "moderate_psi_features": 9,
+            "low_psi_features": 15,
+            "average_psi_excluding_time": 0.18528279761818425
+        },
+        "train_vs_validation": {
+            "features_analyzed": 30,
+            "high_psi_features": 4,
+            "moderate_psi_features": 10,
+            "low_psi_features": 15,
+            "average_psi_excluding_time": 0.17300758349976456
+        }
+    }
+}
